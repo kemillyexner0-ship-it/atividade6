@@ -1,0 +1,8 @@
+salario = float(input("Digite o salário: R$ "))
+parcela = float(input("Digite o valor da parcela: R$ "))
+ 
+if parcela <= salario * 0.30:
+    print("Empréstimo aprovado")
+else:
+    print("Empréstimo negado")
+ 
